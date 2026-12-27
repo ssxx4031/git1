@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# WorkBuddy workspace metadata
+.workbuddy/
+
+# Logs / env
+*.log
+.env
+.env.local
